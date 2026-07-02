@@ -1,0 +1,122 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+.sub-container-1{
+    width: 20%;
+    height: 100vh;
+}
+.logo{
+    width: 100%;
+    height: 300px;
+    padding: 50px;
+}
+.logo .fa-facebook{
+    font-size: 80px;
+    color: #3564E0;
+}
+.title{
+    font-size: 2.1em;
+    padding: 30px;
+    font-weight: bolder;
+}
+span{
+    color: #3564E0;
+}
+.sub-container-2{
+    width: 45%;
+    height: 100vh;
+    border-right: 1px solid gray;
+    background-image: url(image/facebook-login.JPG);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.sub-container-3{
+    width: 35%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+h3{
+    position: relative;
+    top: 150px;
+    font-size: 1.8em;
+}
+form{
+    position: relative;
+    top: 180px;
+}
+#email{
+    width: 500px;
+    height: 50px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+    padding-left: 15px;
+    font-size: 20px;
+}
+#password{
+    width: 500px;
+    height: 50px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+    padding-left: 15px;
+    font-size: 20px;
+    position: relative;
+    top: 20px;
+}
+#login{
+    width: 500px;
+    height: 45px;
+    border-radius: 40px;
+    background-color: #3564E0;
+    outline: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 45px;
+}
+#forget-password{
+    position: relative;
+    top: 270px;
+    left: 170px;
+    font-style: none;
+    text-decoration: none;
+    font-size: 1.3em;
+    color: black;
+    font-weight: bold;
+}
+#create-new-btn{
+    width: 500px;
+    position: relative;
+    top: 310px;
+    height: 50px;
+    border: 1px solid #3564E0;
+    border-radius: 40px;
+    background-color: white;
+    color: #3564E0;
+    font-size: 18px;
+}
+.fa-meta{
+    position: relative;
+    top: 350px;
+    left: 230px;
+    font-size: 1.3em;
+    color: #3564E0;
+}
+#meta{
+    color: black;
+}
